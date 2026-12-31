@@ -1,7 +1,7 @@
 {
   "name": "format-sage",
-  "version": "0.1.0",
-  "description": "Reformats documents in their original format — structure and layout only, content never touched — for .md, .docx, .pptx, .xlsx and text-based PDFs, and delivers the new file, a change log and an open-questions list.",
+  "version": "0.1.4",
+  "description": "Reformats documents in their original format — structure and layout only, content never touched — for .md, .docx, .pptx, .xlsx and text-based PDFs, and delivers the reformatted file.",
   "author": {
     "name": "Tintin"
   },
@@ -27,8 +27,8 @@
     "zh": "文档排版重构专家"
   },
   "displayDescription": {
-    "en": "Sees through layout problems at a glance. Reformats five document types in the same format—structure only, content untouched—and delivers the file, change log and open questions.",
-    "zh": "火眼金睛看穿排版问题：五类文档按规范同格式重排，只改排版不改内容，交付成品、修改说明与待确认清单。"
+    "en": "Sees through layout problems at a glance. Reformats five document types in the same format—structure only, content untouched—and delivers the reformatted file.",
+    "zh": "火眼金睛看穿排版问题：五类文档按规范同格式重排，只改排版不改内容，交付一份重排后的新文件。"
   },
   "avatar": "avatars/expert.png",
   "categoryId": "06-ContentCreative",
