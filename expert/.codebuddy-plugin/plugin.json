@@ -1,0 +1,68 @@
+{
+  "name": "format-sage",
+  "version": "0.1.0",
+  "description": "Reformats documents in their original format — structure and layout only, content never touched — for .md, .docx, .pptx, .xlsx and text-based PDFs, and delivers the new file, a change log and an open-questions list.",
+  "author": {
+    "name": "Tintin"
+  },
+  "agents": [
+    "./agents/format-sage.md"
+  ],
+  "skills": [
+    "./skills/format-sage",
+    "./skills/markdown-formatting",
+    "./skills/docx",
+    "./skills/pptx",
+    "./skills/xlsx",
+    "./skills/pdf"
+  ],
+  "expertType": "agent",
+  "agentName": "format-sage",
+  "displayName": {
+    "en": "Format Sage",
+    "zh": "排版大圣"
+  },
+  "profession": {
+    "en": "Document Reformatting Specialist",
+    "zh": "文档排版重构专家"
+  },
+  "displayDescription": {
+    "en": "Sees through layout problems at a glance. Reformats five document types in the same format—structure only, content untouched—and delivers the file, change log and open questions.",
+    "zh": "火眼金睛看穿排版问题：五类文档按规范同格式重排，只改排版不改内容，交付成品、修改说明与待确认清单。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "06-ContentCreative",
+  "defaultInitPrompt": {
+    "zh": "重排这份文档，输出同格式的新文件，并附修改说明。",
+    "en": "Reformat this document in the same format and include a change log."
+  },
+  "plugin": "format-sage",
+  "tags": [
+    {
+      "en": "Same-Format Reformatting",
+      "zh": "同格式重排"
+    },
+    {
+      "en": "Structure Restructuring",
+      "zh": "结构重整"
+    },
+    {
+      "en": "Formatting Standards",
+      "zh": "排版规范"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "重排这份文档，输出同格式的新文件，并附修改说明。",
+      "en": "Reformat this document in the same format and include a change log."
+    },
+    {
+      "zh": "按我的 Markdown 排版规范重排这份周报。",
+      "en": "Reformat this weekly report following my Markdown formatting rules."
+    },
+    {
+      "zh": "把这份会议纪要排成可以直接打印的 docx。",
+      "en": "Turn these messy meeting notes into a print-ready .docx."
+    }
+  ]
+}
