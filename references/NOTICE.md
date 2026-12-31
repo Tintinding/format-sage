@@ -16,7 +16,7 @@
 - 每份末尾新增“本项目里怎么用”一节，属本项目原创内容；
 - 上游原版以链接为准：<https://github.com/anthropics/skills>
 
-上游许可全文：<https://github.com/anthropics/skills/blob/main/skills/docx/LICENSE.txt>（四个 skill 目录各有一份）。**对外分发或公开本仓库时，需随仓库附带该 LICENSE 副本。**
+上游许可副本已随仓库附带：`references/LICENSE-APACHE-2.0.txt`（取自 <https://github.com/anthropics/skills/blob/main/skills/docx/LICENSE.txt>，四个 skill 目录各有一份同文许可）。
 
 ## 同步记录
 
