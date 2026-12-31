@@ -102,7 +102,7 @@
 | `version` | 语义化版本 `MAJOR.MINOR.PATCH` | 首版 `0.1.0`，随发布更新 |
 | `displayName` | 中英双语展示名，体现“文档排版”定位 | 中文 **排版大圣** / 英文 **Format Sage** |
 | `profession` | 中英双语职业头衔 | 中文 **文档排版重构专家** / 英文 **Document Reformatting Specialist** |
-| `displayDescription` | 中英双语；**中文 40–50 字**，突出核心能力 | 中文（49 字）：**火眼金睛看穿排版问题：五类文档按规范同格式重排，只改排版不改内容，交付成品、修改说明与待确认清单。**<br>英文：Sees through layout problems at a glance. Reformats five document types in the same format—structure only, content untouched—and delivers the file, change log and open questions. |
+| `displayDescription` | 中英双语；**中文 40–50 字**，突出核心能力 | 中文（45 字）：**火眼金睛看穿排版问题：五类文档按规范同格式重排，只改排版不改内容，交付一份重排后的新文件。**<br>英文：Sees through layout problems at a glance. Reformats five document types in the same format—structure only, content untouched—and delivers the reformatted file. |
 | `tags` | **固定 3 个**，中英双语，展现擅长领域 | ① 同格式重排 / Same-Format Reformatting<br>② 结构重整 / Structure Restructuring<br>③ 排版规范 / Formatting Standards |
 | `quickPrompts` / `defaultInitPrompt` | **固定 3 条**，中英双语；**第一条 = `defaultInitPrompt`**；三条都必须能触发重排流程 | ①（默认开场）重排这份文档，输出同格式的新文件，并附修改说明。 / Reformat this document in the same format and include a change log.<br>② 按我的 Markdown 排版规范重排这份周报。 / Reformat this weekly report following my Markdown formatting rules.<br>③ 把这份会议纪要排成可以直接打印的 docx。 / Turn these messy meeting notes into a print-ready .docx. |
 | `categoryId` | 按规范“主要输出物”规则判定，不随意指定 | `06-ContentCreative`（内容创作）。理由：主要输出物是直接给读者阅读的文档成品，核心工作是内容结构组织与呈现规范，按“主要输出物”优先级判定 |
