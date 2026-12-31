@@ -150,9 +150,9 @@
 ## 待确认项
 
 - 项目正式名称。
-- 交付形态（2026-12-31 用户确认，PRD v0.3）：**WorkBuddy 专家（Agent 型 / 智能体）+ 内嵌通用 Skill**；专家包按 WorkBuddy 专家开发规范（v2.0，expert-manager）创建到专家目录（`$WORKBUDDY_CONFIG_DIR/plugins/marketplaces/my-experts/plugins`，未设时 `~/.workbuddy/plugins/marketplaces/my-experts/plugins`），需 `validate_expert.py` → `register_expert.py` → `package_expert.py`；项目仓库是源码与开发资产所在地，发布时同步过去。内嵌 `skills/<name>/` 可复制给 Codex 作可选出口。PRD 第十节 Q1–Q9 已于 2026-12-31 拍板（旧格式支持重排但转新格式须先问用户；批注修订不保留；xlsx 允许受控增删行列/拆表；全部简洁版；暂不公开仓库；上限 50 MB / 100 页）。
+- 交付形态（2026-12-31 用户确认，PRD v0.3）：**WorkBuddy 专家（Agent 型 / 智能体）+ 内嵌通用 Skill**；专家包按 WorkBuddy 专家开发规范（v2.0，expert-manager）创建到专家目录（`$WORKBUDDY_CONFIG_DIR/plugins/marketplaces/my-experts/plugins`，未设时 `~/.workbuddy/plugins/marketplaces/my-experts/plugins`），需 `validate_expert.py` → `register_expert.py` → `package_expert.py`；项目仓库是源码与开发资产所在地，发布时同步过去。内嵌 `skills/<name>/` 可复制给 Codex 作可选出口。PRD 第十节 Q1–Q9 已于 2026-12-31 拍板（旧格式支持重排但转新格式须先问用户；批注修订不保留；xlsx 允许受控增删行列/拆表；全部简洁版；上限 50 MB / 100 页）。2026-12-31 用户改为**公开仓库**：`github.com/Tintinding/format-sage`（public），`.agent/memory/` 已在公开前移除并加入 `.gitignore`。
 - 专家展示信息（2026-12-31 定稿，PRD v0.5）：`name/agentName/plugin` = `format-sage`；中文名「排版大圣」/ 英文名 Format Sage；头衔「文档排版重构专家」/ Document Reformatting Specialist；中文描述 49 字；3 个标签（同格式重排 / 结构重整 / 排版规范）；3 条推荐问法（第一条为默认开场）；分类 `06-ContentCreative`；头像取用户提供的悟空图裁剪，存 `expert/avatars/expert.png`（512×512 PNG）。
 - 技术栈、目录结构、安装 / 构建 / 测试的确定命令与验收标准。
-- 公开或分享仓库：暂不考虑（Q7），`.agent/memory/` 继续随本地仓库保存；要公开时先剔除并加入 `.gitignore`。
+- 公开或分享仓库：**公开**（2026-12-31 用户确认；`github.com/Tintinding/format-sage`，visibility=public）。`.agent/memory/` 已删除并加入 `.gitignore`，公开仓库不含内部记忆与临时产物。
 - 本机文档工具（2026-12-31 核查）：`pandoc` 在 `C:\Users\tian_\AppData\Local\Pandoc\pandoc.exe`，LibreOffice 在 `C:\Program Files\LibreOffice\program\soffice.com`，poppler 在 WinGet 包目录 `oschwartz10612.Poppler...\poppler-26.09.0\Library\bin`；三者均未进入当前会话的 PATH，调用需绝对路径或新终端。
 - `CLAUDE.md` 首行入口统一采用 `.agent` 模板规定的 `@AGENTS.md` 写法（原指令中的 `@//agents.md/` 写法无法被 Claude Code 解析为导入）。
